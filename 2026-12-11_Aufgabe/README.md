@@ -176,11 +176,11 @@ Versuch 1 (df = 1 und df = 6). Erkläre, warum sich der p-Wert ändert, obwohl X
 gleich bleibt.
 
 ```text
-p-Wert bei df = 3 (Aufgabe 2): 0,00397 (R: p-value = 0,003973; Excel B34: 0,0039728).
-p-Wert bei df = 1 (Versuch 1, B36): 0,000261.
-p-Wert bei df = 6 (Versuch 1, B37): 0,0381.
+p-Wert bei df = 3: 0,00397
+p-Wert bei df = 1: 0,000261
+p-Wert bei df = 6: 0,0381
 
-Der p-Wert hängt von zwei Größen ab: von X² und von df. Bei gleichem X² = 13,331 legt df fest, welche Chi-Quadrat-Verteilung (welcher Maßstab) gilt. Mit mehr Freiheitsgraden liegt rechts von X² eine größere Fläche unter der Verteilung, deshalb wird der p-Wert von df = 1 (0,000261) über df = 3 (0,00397) bis df = 6 (0,0381) immer größer, obwohl sich an X² nichts ändert.
+X² bleibt gleich (13,331). Der p-Wert hängt aber auch von df ab: Je größer df, desto größer wird der p-Wert bei gleichem X².
 ```
 
 **3b** (2 P) Was zeigt Versuch 2? Nenne X² bei den verdoppelten Zahlen und
@@ -188,7 +188,7 @@ erkläre, ob die Backlinien dadurch unterschiedlichere Ergebnisse liefern als
 vorher.
 
 ```text
-X² steigt bei den verdoppelten beobachteten Häufigkeiten von 13,331 auf 26,662 (R: 26.66207) – X² verdoppelt sich also. Die Backlinien liefern dadurch aber nicht unterschiedlichere Ergebnisse als vorher: Alle acht Zellen wurden mit 2 multipliziert, die Anteile und Verhältnisse zwischen den Linien bleiben gleich, und nur die Fallzahl hat sich von 392 auf 784 verdoppelt. X² wächst also allein wegen der größeren Stichprobe (der p-Wert würde dadurch kleiner), nicht weil der Zusammenhang stärker wäre.
+X² steigt von 13,331 auf 26,662, verdoppelt sich also. Die Backlinien sind dadurch aber nicht unterschiedlicher: Alle Häufigkeiten wurden verdoppelt, die Anteile bleiben gleich. X² wird nur größer, weil es doppelt so viele Fälle sind (784 statt 392).
 ```
 
 **3c** (2 P) Denke dir eine zweite Bäckerei mit derselben Kreuztabelle der
@@ -197,7 +197,7 @@ ob der p-Wert über oder unter 0,05 liegt. Wie lautet die Entscheidung über H�
 und was bedeutet sie für die vier Linien dieser Bäckerei, was nicht?
 
 ```text
-Bei 4 Zeilen und 2 Spalten ist df = (4 − 1) · (2 − 1) = 3. Der Grenzwert für p < 0,05 liegt bei df = 3 bei X² = 7,81 (Tabelle). X² = 2,1 liegt darunter, also ist der p-Wert größer als 0,05 (genau etwa 0,55). H₀ wird daher nicht verworfen: Es gibt keinen Beleg dafür, dass sich die vier Linien dieser Bäckerei in der Häufigkeit von Teiglingen ausserhalb der Toleranz unterscheiden. Das bedeutet aber nicht, dass die vier Linien bewiesenermaßen gleich gut sind – ein nicht signifikantes Ergebnis ist nur ein fehlender Hinweis auf einen Unterschied, kein Beweis für Gleichheit.
+df = (4 − 1) · (2 − 1) = 3. Der Grenzwert für p < 0,05 liegt bei df = 3 bei 7,81. X² = 2,1 liegt darunter, also ist p > 0,05. H₀ wird nicht verworfen: Es gibt keinen Beleg, dass die vier Linien unterschiedlich sind. Es ist aber auch nicht bewiesen, dass sie gleich sind.
 ```
 
 **3d** (2 P) In der Bäckerei gehen rund 392 Teiglinge in den Test ein, bei den
@@ -206,7 +206,7 @@ das, der Zusammenhang bei den Studierenden ist „4000-mal stärker"? Begründe 
 den beiden Gründen, die X² größer machen.
 
 ```text
-Nein. X² ist kein direktes Maß für die Stärke eines Zusammenhangs und darf zwischen so verschiedenen Tabellen nicht einfach verglichen werden, weil X² aus zwei Gründen größer wird: Erstens wächst X² mit der Fallzahl – bei den Studierenden gehen rund 362 000 Fälle in den Test ein, bei der Bäckerei nur 392, und schon eine Verdoppelung der Fälle verdoppelt X² (Versuch 2). Zweitens hat die Tabelle der Studierenden 10 · 6 = 60 Zellen (df = 45) statt 8 Zellen (df = 3); X² ist die Summe der Beiträge über alle Zellen und wird deshalb allein durch die größere Tabelle größer. Dass X² bei den Studierenden etwa 54 500 und bei der Bäckerei etwa 13 beträgt, heißt also nicht, dass der Zusammenhang „4000-mal stärker“ ist.
+Nein. X² wird größer, wenn es mehr Fälle gibt (362 000 statt 392), und wenn die Tabelle mehr Zellen hat (60 statt 8). Deshalb kann man die beiden X²-Werte nicht direkt vergleichen. Der Zusammenhang bei den Studierenden ist also nicht „4000-mal stärker“.
 ```
 
 ### Aufgabe 4
@@ -215,7 +215,8 @@ Nein. X² ist kein direktes Maß für die Stärke eines Zusammenhangs und darf z
 niedrigsten Frauenanteil im Bachelor, jeweils mit dem Prozentsatz.
 
 ```text
-Den höchsten Frauenanteil im Bachelor hat Gesundheit und Soziales mit 76,9 % (Frauenanteil-Tabelle, Zeile 9). Den niedrigsten Frauenanteil im Bachelor hat Informatik und Kommunikation mit 20,4 % (Zeile 6).
+Höchster Frauenanteil im Bachelor: Gesundheit und Soziales mit 76,9 %.
+Niedrigster Frauenanteil im Bachelor: Informatik und Kommunikation mit 20,4 %.
 ```
 
 **4b** (3 P) Nenne drei Zellen mit der größten Abweichung. Schreibe zu jeder:
@@ -223,9 +224,9 @@ Fachrichtung, Spalte, Abweichungswert und ob dort mehr oder weniger Studierende
 beobachtet werden als erwartet.
 
 ```text
-- Informatik und Kommunikation, Spalte Bachelor_männlich: Abweichung +79,9; dort werden deutlich mehr Männer beobachtet als erwartet.
-- Pädagogik, Spalte Bachelor_weiblich: Abweichung +69,4; dort werden deutlich mehr Frauen beobachtet als erwartet.
-- Technik und Ingenieurwesen, Spalte Bachelor_männlich: Abweichung +69,4; dort werden deutlich mehr Männer beobachtet als erwartet.
+- Informatik und Kommunikation, Bachelor_männlich: +79,9 (mehr Männer als erwartet)
+- Pädagogik, Bachelor_weiblich: +69,4 (mehr Frauen als erwartet)
+- Technik und Ingenieurwesen, Bachelor_männlich: +69,4 (mehr Männer als erwartet)
 ```
 
 **4c** (3 P) Beschreibe in drei bis vier Sätzen das Muster: Welche
@@ -233,12 +234,12 @@ Fachrichtungen sind von Frauen oder von Männern stärker besetzt als erwartet?
 Ändert sich das Muster vom Bachelor über den Master zum Doktorat?
 
 ```text
-Im Bachelor sind Frauen vor allem in Pädagogik (+69,4), Kunst und Geisteswissenschaften (+30,9), Gesundheit und Soziales (+19,7) und Sozialwissenschaften (+16,1) stärker vertreten als erwartet, Männer dagegen deutlich in Informatik und Kommunikation (+79,9), Technik und Ingenieurwesen (+69,4) und Naturwissenschaften (+21,3). Im Master sind Frauen zusätzlich in Wirtschaft und Recht (+44,4), Sozialwissenschaften (+25,0), Gesundheit und Soziales (+25,7) und Land- und Forstwirtschaft (+18,9) überrepräsentiert, Männer in Wirtschaft und Recht (+53,2), Informatik und Kommunikation (+24,2) und Technik und Ingenieurwesen (+23,2), während Frauen in Informatik und Technik klar unter dem Erwartungswert liegen (−49,3 bzw. −52,3). Im Doktorat ist die Abweichung insgesamt kleiner; mehr Frauen als erwartet gibt es in Kunst und Geisteswissenschaften (+22,3), Land- und Forstwirtschaft (+18,3), Gesundheit und Soziales (+16,7) und Naturwissenschaften (+14,1), mehr Männer in Technik und Ingenieurwesen (+33,0), Naturwissenschaften (+26,1) und Informatik und Kommunikation (+9,7). Das Grundmuster bleibt also erhalten – Frauen eher in Pädagogik sowie Geistes-, Sozial- und Gesundheitsfächern, Männer eher in Informatik und Technik –, verschiebt sich aber zwischen den Abschlüssen, zum Beispiel bei Wirtschaft und Recht (Bachelor negativ, Master stark positiv) und bei Pädagogik, wo Frauen im Doktorat unter dem Erwartungswert liegen (−22,5).
+Im Bachelor sind Frauen vor allem in Pädagogik (+69,4) und Kunst und Geisteswissenschaften (+30,9) stärker vertreten als erwartet, Männer in Informatik und Kommunikation (+79,9) und Technik und Ingenieurwesen (+69,4). Im Master sind Frauen vor allem in Wirtschaft und Recht (+44,4) und Gesundheit und Soziales (+25,7) überrepräsentiert, Männer in Wirtschaft und Recht (+53,2) und Technik und Ingenieurwesen (+23,2); Frauen liegen in Informatik und Technik unter dem Erwartungswert (−49,3 und −52,3). Im Doktorat ist das Muster ähnlich, aber schwächer: mehr Frauen in Kunst und Geisteswissenschaften (+22,3) und Land- und Forstwirtschaft (+18,3), mehr Männer in Technik und Ingenieurwesen (+33,0) und Naturwissenschaften (+26,1). Insgesamt bleiben Frauen eher in sozialen und geisteswissenschaftlichen Fächern, Männer eher in Informatik und Technik; bei Wirtschaft und Recht verschiebt sich das Muster zwischen Bachelor und Master stark.
 ```
 
 **4d** (2 P) Nenne zwei mögliche Erklärungen für das Muster. Schreibe dazu
 einen Satz, was der Chi-Quadrat-Test über die Ursachen *nicht* aussagt.
 
 ```text
-Zwei mögliche Erklärungen: Erstens prägen Rollenbilder, geschlechtsspezifische Interessen und die Fächerwahl in der Schule die Studienwahl (Technik und Informatik gelten eher als „männlich“, Pädagogik und Gesundheit und Soziales eher als „weiblich“). Zweitens fehlen in manchen Fächern weibliche Vorbilder, oder Berufswünsche und Erwartungen an die Vereinbarkeit von Beruf und Familie lenken Frauen und Männer unterschiedlich in bestimmte Fachrichtungen. Der Chi-Quadrat-Test zeigt nur, dass ein Zusammenhang zwischen Fachrichtung und Geschlecht besteht und die beobachteten Abweichungen nicht zufällig sind; er sagt nichts darüber aus, warum dieser Zusammenhang entsteht, und belegt keine Ursache.
+Zwei mögliche Erklärungen: Rollenbilder und Interessen in der Schule lenken Frauen eher in soziale und geisteswissenschaftliche Fächer und Männer eher in Technik und Informatik. Auch fehlende Vorbilder oder die Vereinbarkeit von Beruf und Familie können eine Rolle spielen. Der Chi-Quadrat-Test zeigt nur, dass ein Zusammenhang besteht – er sagt nichts über die Ursachen aus.
 ```
